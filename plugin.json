@@ -1,0 +1,17 @@
+{
+  "name": "tax-inspection-defense-playbook",
+  "displayName": "Chuẩn bị hồ sơ giải trình và bảo vệ số liệu khi thanh tra kiểm tra thuế",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/tax-inspection-defense-playbook",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Chuẩn bị hồ sơ giải trình và bảo vệ số liệu khi thanh tra kiểm tra thuế - Xây dựng bộ hồ sơ giải trình chuẩn chỉnh | AI Skill Thuế 2026",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill tax-inspection-defense-playbook cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho tax-inspection-defense-playbook"
+  ]
+}
